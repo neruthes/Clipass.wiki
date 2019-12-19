@@ -25,16 +25,18 @@ clipass so github 'otpauth://totp/Example:alice@google.com?secret=JBSWY3DPEHPK3P
 
 ```
 clipass otp github
+clipass o github
 ```
 
 # Export TBOTP Secret
 
 ```
 clipass export-otp github
+clipass eo github
 ```
 
 # Export Data
 
 ```
-clipass
+clipass export-data
 ```
