@@ -1,6 +1,8 @@
 # Abstract
 
-# Set Password
+# Usages
+
+## Set Password
 
 ```
 clipass set github
@@ -9,27 +11,27 @@ clipass s github
 
 Set operation will fail if a password has already occupied the name. If you want to overwrite, use `set-sudo` instead.
 
-# Generate Password
+## Generate Password
 
 ```
 clipass gen github
 clipass g github
 ```
 
-# Copy Password
+## Copy Password
 
 ```
 clipass copy github
 clipass c github
 ```
 
-# Delete Password
+## Delete Password
 
 ```
-clipass delete-password github
+clipass rm github
 ```
 
-# Set TBOTP
+## Set TBOTP (Not Implemented Yet)
 
 ```
 clipass set-otp github 'otpauth://totp/Example:alice@google.com?secret=JBSWY3DPEHPK3PXP&issuer=Example'
@@ -38,27 +40,27 @@ clipass so github 'otpauth://totp/Example:alice@google.com?secret=JBSWY3DPEHPK3P
 
 Set operation will fail if a TBOPT has already occupied the name. If you want to overwrite, use `set-sudo` instead.
 
-# Copy TBOTP
+## Copy TBOTP (Not Implemented Yet)
 
 ```
 clipass otp github
 clipass co github
 ```
 
-# Export TBOTP Secret
+## Export TBOTP Secret (Not Implemented Yet)
 
 ```
 clipass export-otp github
 clipass eo github
 ```
 
-# Delete TBOTP
+## Delete TBOTP (Not Implemented Yet)
 
 ```
 clipass delete-tbotp github
 ```
 
-# Export Data
+## Export Data (Not Implemented Yet)
 
 ```
 clipass export-data
