@@ -1,5 +1,12 @@
 # Abstract
 
+# Set Password
+
+```
+clipass set github
+clipass s github
+```
+
 # Generate Password
 
 ```
@@ -21,11 +28,11 @@ clipass set-otp github 'otpauth://totp/Example:alice@google.com?secret=JBSWY3DPE
 clipass so github 'otpauth://totp/Example:alice@google.com?secret=JBSWY3DPEHPK3PXP&issuer=Example'
 ```
 
-# Get TBOTP
+# Copy TBOTP
 
 ```
 clipass otp github
-clipass o github
+clipass co github
 ```
 
 # Export TBOTP Secret
